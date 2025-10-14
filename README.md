@@ -1,82 +1,83 @@
-<div id = "header" align = "center">
-    <img src="https://media.giphy.com/media/xTk9ZZvJbApGt3vy3C/giphy.gif" width="400" aling >
-    <h1 align = "center"> Hi!, Im Acevedo</h1>
+<!-- ======================== HEADER & ANIMACIÓN ======================== -->
+<div align="center">
+
+  <img src="https://media.giphy.com/media/xTk9ZZvJbApGt3vy3C/giphy.gif" width="400" alt="Welcome GIF">
+
+  <h1>👋 Hi, I’m Juan Pablo Acevedo Mira</h1>
+  <h3>Software Engineer · Cloud Architect · Microservices Enthusiast</h3>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=5000&pause=1000&center=true&vCenter=true&repeat=false&width=500&lines=Building+Cloud+Solutions;Kubernetes,+GCP,+CI/CD;Always+Learning" alt="Typing Animation"/>
+  </a>
+
 </div>
 
 ---
 
-<div id="Typer" align ="center">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1000&center=true&vCenter=true&repeat=false&width=435&lines=Software+engineer" alt="Typing SVG" /></a>
-</div>
+<!-- ======================== ABOUT ME ======================== -->
+## 🧑‍💻 About Me
+
+- 🔭 I’m currently working on scalable cloud architectures, microservices, and Kubernetes.  
+- 🌱 Always learning and evolving: diving deeper into GCP, observability, and site reliability.  
+- 💡 I love translating business requirements into efficient, clean, and maintainable code.  
+- 📫 Reach me: juanpabblo789@gmail.com | [LinkedIn](https://www.linkedin.com/in/juan-pablo-acevedo-62b019190/)  
+- 📸 I occasionally share my journey and behind-the-scenes on [Instagram @jp.ac15](https://www.instagram.com/jp.ac15/)
 
 ---
 
-### About me 
+<!-- ======================== BADGES & STATISTICS ======================== -->
+<div align="center">
 
- - 📸 I regulary post some stuff on my insta [@jp.ac15](https://www.instagram.com/jp.ac15/)
- - 🌱 I’m currently learning more about GCP, Cloud Enviroments, Kubernetes and Microservices.
- - 📫 How to reach me: juanpabblo789@gmail.com
- - ☁ My Linkedin: [Juan Pablo Acevedo Mira](https://www.linkedin.com/in/juan-pablo-acevedo-62b019190/)
-
----
-
-<div id ="badges" align ="center">
-    <a href="https://twitter.com/juanpabblo18" align ="center">
-        <img src="https://img.shields.io/twitter/follow/juanpabblo18?color=blue&logo=twitter&style=for-the-badge" alt="Twitter Badge">
-    </a>
-</div>
-
-
-<div id ="badges" align ="center">
-
-[![](https://komarev.com/ghpvc/?username=juanpabblo16&label=PROFILE+VIEWS&style=for-the-badge)
-](https://github.com/juanpabblo16)    
+[![Profile views](https://komarev.com/ghpvc/?username=juanpabblo16&label=Profile+Views&style=for-the-badge&color=blue)](https://github.com/juanpabblo16)
+[![Twitter Follow](https://img.shields.io/twitter/follow/juanpabblo18?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/juanpabblo18)
 
 </div>
-
-
----
-
 
 <p align="center">
-  <img height="50%" width="auto" src ="https://github-readme-stats.vercel.app/api?username=juanpabblo16&show_icons=true&count_private=true&theme=darcula&hide_border=true&hide=issues,contribs&bg_color=00000000">
-  <img height="50%" width="auto" src ="https://github-readme-stats.vercel.app/api/top-langs/?username=juanpabblo16&layout=compact&hide_border=true&theme=dark&bg_color=00000000&langs_count=6&hide=jupyter%20notebook,tex,css,php&exclude_repo=Pacman-AI">
-  <img src ="https://github-readme-streak-stats.herokuapp.com?user=juanpabblo16&theme=darcula&hide_border=true&background=FFFFFF00">
-  <br>
-  <br>
-  <a href="https://www.buymeacoffee.com/juanpabblo3"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" height="50" width="210" alt="aveek.saha" /></a>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=juanpabblo16&show_icons=true&count_private=true&theme=darcula&hide_border=true&hide=issues,contribs&bg_color=00000000" alt="GitHub Stats"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanpabblo16&layout=compact&hide_border=true&theme=darcula&bg_color=00000000&langs_count=6&exclude_repo=Pacman-AI" alt="Top Languages"/>
 </p>
 
-<!-- <p align="center">
-  <img align="left" src ="https://github-readme-stats.vercel.app/api/pin/?username=juanpabblo16&repo=ytdx">
-  <img align="right" src ="https://github-readme-stats.vercel.app/api/pin/?username=juanpabblo16&repo=pixel-weather">
-</p> -->
-
-
----
-### Languajes and Frameworks
-
-[![My Skills](https://skillicons.dev/icons?i=java,py,nodejs,spring,gradle,maven,mysql,postman,scala,react,js,html,css,materialui,nextjs)
-](https://github.com/juanpabblo16)
-## Tools
-
-[![My Tools](https://skillicons.dev/icons?i=ps,ae,idea,linkedin,vscode,eclipse,git,github,gitlab,discord)
-](https://github.com/juanpabblo16)
+<p align="center">
+  <img src="https://github-readme-streak-stats.heroku…app.com?user=juanpabblo16&theme=dark&hide_border=true&background=FFFFFF00" alt="GitHub Streak"/>
+</p>
 
 ---
 
-### Trends:
+<!-- ======================== SKILLS & TOOLS ======================== -->
+## 🛠 Skills & Technologies
 
-<div id ="badges" align ="center">
-    
-[![GitHub Trends SVG](https://api.githubtrends.io/user/svg/juanpabblo16/repos?time_range=one_year&group=other&loc_metric=changed&theme=classic)](https://github.com/juanpabblo16)
-</div>
+[![Skills](https://skillicons.dev/icons?i=java,python,nodejs,spring,gradle,maven,mysql,postgres,react,nextjs,html,css)](https://github.com/juanpabblo16)
+
+[![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,docker,kubernetes,aws,gcp)](https://github.com/juanpabblo16)
+
+---
+
+<!-- ======================== TREND & ACTIVITY ======================== -->
+## 📊 Activity & Trends
+
+
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=83412917" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=83412917&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @juanpabblo16" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=83412917&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
 
 ---
 
-<div id ="badges" align ="center">
-    
-[![Juan´s WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=juanpabblo16)](https://github.com/juanpabblo16)
 
-</div>
+<!-- ======================== CONTRIBUCIONES & COLABORACIONES ======================== -->
+## 🤝 Contributing & Collaborations
+
+- Siempre abierto a colaboraciones interesantes: open-source, mentoria.  
+- Me esfuerzo por mantener buenos estándares de documentación, pruebas automatizadas, limpieza de código y despliegue continuo.  
+- Revisa mis **Good First Issues** si quieres empezar con un proyecto sencillo.
+
+---
+
+<!-- ======================== QUOTE & CIERRE ======================== -->
+<p align="center">
+  <em>“Simplicity is the soul of efficiency.”</em>  
+</p>
