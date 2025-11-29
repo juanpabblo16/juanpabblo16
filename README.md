@@ -40,28 +40,6 @@
 
 ---
 
-<!-- ======================== GITHUB STATS ======================== -->
-## 📈 GitHub Stats & Analytics
-
-<div align="center">
-
-  <!-- Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=juanpabblo16&theme=algolia&no-bg=true&no-frame=true&margin-w=15" />
-
-  <br><br>
-
-  <!-- Stats -->
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=juanpabblo16&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
-  
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanpabblo16&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
-
-  <br><br>
-
-  <!-- Streak -->
-  <img src="https://streak-stats.demolab.com/?user=juanpabblo16&theme=tokyonight&hide_border=true" />
-
-</div>
-
 <!-- ======================== SKILLS & TOOLS ======================== -->
 ## 🛠 Skills & Technologies
 
